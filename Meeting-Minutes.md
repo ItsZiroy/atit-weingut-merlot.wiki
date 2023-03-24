@@ -15,4 +15,6 @@ Open talking points:
 * Should we prototype a UI how we imagine it as well as one that can actually be implemented in the given solution (java fx/ webbrowser)
 
 ## 24.03.2023
-* Creating accounts for SonarQube
+* Creating accounts for SonarQube and explanation of general use of tools
+* Talking about the detailed process of winemaking and discussing which parts we would like to digitalise in the scope of our project
+* Dividing our group in two teams, one for first UI design ideas and one for creating our data model
