@@ -13,3 +13,6 @@ Open talking points:
 * How are we going to develop the UI. Will it be native java swing/fx or are we setting up a web server and build the frontend for the browser?
 * What is the scope of the development?
 * Should we prototype a UI how we imagine it as well as one that can actually be implemented in the given solution (java fx/ webbrowser)
+
+## 24.03.2023
+* Creating accounts for SonarQube
