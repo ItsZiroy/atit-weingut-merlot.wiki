@@ -1,0 +1,25 @@
+## 22.03.2023
+Allgemeines Brainstorming über innovative Geschäftsideen im Umfeld Weingut.
+Entscheidung, einen landwirtschaflichen Planer zu erstellen, der ein Lagersystem integriert. Dieses Lagersystem soll in Java implementiert werden.
+
+Entscheidung, folgende Tools zu nutzen:
+* GitHub Projects für das Projektmanagement
+* GitHub als Entwicklungsplattform
+* Figma für Prototyping
+* [dbdiagram.io](https://dbdiagram.io/home) für die Datenmodell-Modellierung
+* Java Maven als Build-Werkzeug
+
+Offene Punkte:
+* Wie werden wir das UI entwickeln? Native JavaSwing/FX oder Aufsetzen eines Webservers and Erstellung des Frontends für den Browser?
+* Was ist der Umfang der Entwicklung?
+* Sollen wir eine Benutzeroberfläche prototypisieren, wie wir sie uns vorstellen, und eine, die in der gegebenen Lösung (Java FX/Webbrowser) tatsächlich implementiert werden kann? (java fx/ webbrowser)
+
+## 24.03.2023
+* Anlegen von Konten für SonarQube und Erklärung der allgemeinen Nutzung der Tools
+* Besprechung des detaillierten Prozesses der Weinherstellung und Diskussion darüber, welche Teile wir im Rahmen unseres Projekts digitalisieren möchten
+* Aufteilung unserer Gruppe in zwei Teams, eines für erste UI-Design-Ideen (Dennis & Maxi) und eines für die Erstellung unseres Datenmodells (Yannik & Laura)
+
+Gespräch mit Patrick:
+* Java FX ist ausreichend
+* Sprache darf Deutsch sein
+* Schnittstelle reicht als theoretisches Konstrukt
