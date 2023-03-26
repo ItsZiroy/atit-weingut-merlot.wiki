@@ -1,10 +1,10 @@
-Welcome to the project wiki of atit-weingut-merlot.
+Willkommen im Projekt-Wiki von atit-weingut-merlot.
 
-This wiki will be divided in a technical and a business section.
+Dieses Wiki wird in einen technischen und einen geschäftlichen Teil unterteilt.
 
-### Business related topics
-* [Business Purpose](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Business-Purpose)
+### Geschäftsbezogene Themen
+* [Geschäftszweck](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Gesch%C3%A4ftszweck)
 * [Berufsbild Winzer und Digitalisierungsmöglichkeiten](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Berufsbild-Winzer-und-Digitalisierungsm%C3%B6glichkeiten)
-* [Meeting Minutes](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meeting-Minutes)
-* [Open Questions](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Open-Questions)
-### Implementation related topics
+* [Meetingprotokolle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meetingprotokolle)
+* [Offene Fragen](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Offene-Fragen)
+### Themen zur Implementierung
