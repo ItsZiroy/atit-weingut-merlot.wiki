@@ -14,6 +14,9 @@ Nun erzeugt man ein Token und kopiert die drei Werte aus dem Maven-Befehl wie un
 
 <img width="1533" alt="Screenshot 2023-03-23 um 17 15 47" src="https://user-images.githubusercontent.com/44354000/227268074-7ae4bda6-a84d-4335-afe1-3182ad0d768d.png">
 
+## Einrichten von TravisCI
+Vorraussetzung ist der Besitz eines Travis Account und die Verbindung seines GitHub accounts. Die [.travis.yml](https://github.com/ItsZiroy/atit-weingut-merlot/blob/main/.travis.yml) Datei übernimmt dann den Rest der Pipeline Erstellung.
+
 Damit das travis ci korrekt ausgeführt werden kann, müssen auf der Travis-Website folgende ENV-Variablen eingerichtet werden:
 
 `SONAR_HOST=` Url der Sonar Instance
