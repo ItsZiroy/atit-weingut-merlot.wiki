@@ -9,3 +9,4 @@ Dieses Wiki wird in einen technischen und einen geschäftlichen Teil unterteilt.
 * [Offene Fragen](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Offene-Fragen)
 ### Themen zur Implementierung
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
+* [Continuous Integration](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Continuous-Integration)
