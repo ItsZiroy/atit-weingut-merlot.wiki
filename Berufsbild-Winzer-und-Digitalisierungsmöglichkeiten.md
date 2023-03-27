@@ -1,4 +1,4 @@
-## Berufsbild Winzer
+### Berufsbild Winzer
 
 WinzerInnen haben vielfältige Aufgaben in ihrem Berufsalltag zu erledigen, da sie für den gesamten Produktionsprozess des Weines verantwortlich sind. Dabei gibt es unserer Meinung nach verschiedenste Punkte, bei denen Digitalisierung die Arbeit deutlich vereinfachen oder unterstützend wirken kann. 
 
