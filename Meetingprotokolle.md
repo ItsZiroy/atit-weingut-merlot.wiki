@@ -23,3 +23,11 @@ Gespräch mit Patrick:
 * Java FX ist ausreichend
 * Sprache darf Deutsch sein
 * Schnittstelle reicht als theoretisches Konstrukt
+
+## 27.03.2023
+* Vorstellung der ersten MockUp-Ideen
+* Vorstellung des ersten Entwurfes des Datenmodells
+* Implementierungsvorschlag vom Umfang "Wein anlegen können und mit seinem Gärungsprozess und Überprüfungen einpflegen können" wurde angenommen
+* Besprechung der Anforderungen der für den Implementierungsvorschlag benötigten Reihenfolge der Schritte im System sowie (logische) Anforderungen an das UI
+* Überlegung, ein Use-Case-Diagramm/ -Dokument zur formellen Verschriftlichung unserer mündlichen Annahmen?
+* Grober Überblick über zeitlichen Rahmen und damit verbundener Aufgaben (z.B. Abschlusspräsentation)
