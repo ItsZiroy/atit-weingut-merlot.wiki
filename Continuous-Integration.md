@@ -1,4 +1,4 @@
-Als CI Service wird https://www.travis-ci.com in Kombination mit einer individuell gehosteten [Sonarqube Community Instance] (https://www.sonarsource.com/products/sonarqube/downloads/) für Sicherheitsprüfungen verwendet.
+Als CI Service wird https://www.travis-ci.com in Kombination mit einer individuell gehosteten [Sonarqube Community Instance](https://www.sonarsource.com/products/sonarqube/downloads/) für Sicherheitsprüfungen verwendet.
 
 ## Einrichten von Sonar
 Man muss eine funktionierende Sonarqube-Instanz haben. Dazu kann man die [Dokumentation](https://docs.sonarqube.org/latest/setup-and-upgrade/overview/) auf der Webseite von Sonarqube nutzen.
@@ -16,11 +16,11 @@ Nun erzeugt man ein Token und kopiert die drei Werte aus dem Maven-Befehl wie un
 
 Damit das travis ci korrekt ausgeführt werden kann, müssen auf der Travis-Website folgende ENV-Variablen eingerichtet werden:
 
-`SONAR_HOST=`
+`SONAR_HOST=` Url der Sonar Instance
 
-`SONAR_PROJECT_KEY=`
+`SONAR_PROJECT_KEY=` Project Key von oben erstelltem Projekt
 
-`SONAR_LOGIN=`
+`SONAR_LOGIN=` Der Login Key con oben erstelltem Projekt
 
 Dazu geht man in die Einstellungen des Repositorys auf der Travis-Website und fügt die Variablen hinzu:
 <img width="1528" alt="Screenshot 2023-03-23 um 17 20 25" src="https://user-images.githubusercontent.com/44354000/227268860-cd79547f-2518-49d2-b9cf-b7d41ff68ca9.png">
