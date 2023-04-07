@@ -31,3 +31,8 @@ Gespräch mit Patrick:
 * Besprechung der Anforderungen der für den Implementierungsvorschlag benötigten Reihenfolge der Schritte im System sowie (logische) Anforderungen an das UI
 * Überlegung, ein Use-Case-Diagramm/ -Dokument zur formellen Verschriftlichung unserer mündlichen Annahmen?
 * Grober Überblick über zeitlichen Rahmen und damit verbundener Aufgaben (z.B. Abschlusspräsentation)
+
+## 07.04.2023
+* Vorstellung des bisher umgesetzten Datenmodells
+* Einführung in JavaFX und den Scene Builder
+* Versuch, die Datenbank bei allen zum Laufen zu bringen -> muss nochmal genauer betrachtet werden
