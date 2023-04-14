@@ -36,3 +36,7 @@ Gespräch mit Patrick:
 * Vorstellung des bisher umgesetzten Datenmodells
 * Einführung in JavaFX und den Scene Builder
 * Versuch, die Datenbank bei allen zum Laufen zu bringen -> muss nochmal genauer betrachtet werden
+
+## 14.04.2023
+* Testen der Installationsanleitung, indem die übrigen Teammitglieder das Projekt bei sich aufsetzen
+* Erklärung des SceneBuilders und der Integration in IntelliJ
