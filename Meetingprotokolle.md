@@ -40,3 +40,26 @@ Gespräch mit Patrick:
 ## 14.04.2023
 * Testen der Installationsanleitung, indem die übrigen Teammitglieder das Projekt bei sich aufsetzen
 * Erklärung des SceneBuilders und der Integration in IntelliJ
+
+### Review:
+Ideen:
+* Sensorik bei Weinreben mit Mocken
+* Meldungen bei Abweichungen rausschicken
+* Traubensaft möglich?
+
+Datamodel:
+* gestrichelte Linie vs. durchgezogene Linie --> alle durchgezogen?
+* Welche Prozesse drum herum? Auch nicht technisch? --> Fluss-/Prozessdiagramm, User-Interaction-Diagram(, Ablaufdiagramm, Prozessbeschreibungsdiagramm) --> was fehlt noch wird ersichtlich ([Beispiel](https://en.wikipedia.org/wiki/Use_case_diagram))
+* Was ist im Fall von unvorhergesehenen Ereignissen? Abbruch?
+
+Implementierung:
+* sehr großer Umfang? Zu viel? ggf. nur stichprobenartige Kontrolle
+* Überprüfung ist spannender, nicht nur Anlegen
+* ggf. Datenbank vorausfüllen, erst ab Überprüfungen ansetzen
+
+Unsere Fragen:
+* DB Queries können nur mit DB getestet werden; Integrationstest notwendig; "maven erklären, dass erst in verify (nach Integrationtest) getestet werden soll" --> keine andere Datenbank verwenden;
+* Überprüfung der Abstrahierung von "JPA-Sprache"?
+* Manuelle Tests sind auch akzeptabel
+* set-Methoden sollen getestet werden, z.B. Threads mit Sperren berücksichtigen
+* get-Methoden müssen nicht unbedingt getestet werden, Anmerkungen bei Übergabedokument mit Begründung!
