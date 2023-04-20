@@ -63,3 +63,8 @@ Unsere Fragen:
 * Manuelle Tests sind auch akzeptabel
 * set-Methoden sollen getestet werden, z.B. Threads mit Sperren berücksichtigen
 * get-Methoden müssen nicht unbedingt getestet werden, Anmerkungen bei Übergabedokument mit Begründung!
+
+## 18.04.2023
+* Absprachen, welche Inspirationen wir aus dem Review umsetzen wollen
+* Aufgabenaufteilung von Diagrammen (Flussdiagramm für den Gärungsprozess und Use-Case-Diagram für die gesamte Idee)
+* Gemeinsamer Beginn des UIs des zu implementierenden Teils (Anstehende Überprüfungen für Chargen) und Implementierung der dafür benötigten Logik
