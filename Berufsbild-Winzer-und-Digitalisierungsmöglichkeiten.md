@@ -8,7 +8,7 @@ Ein weiterer Aufgabenbereich ist die Ernte per Hand oder Maschine und dem anschl
 
 Nachdem der Wein fertig ist, muss dieser abgefüllt, beschriftet und gelagert werden. Außerdem gehören der Verkauf sowie die Kundeninteraktion mit zum Berufsbild. Hier sehen wir durch ein integriertes Warehouse System einen großen Vorteil für weniger manuelle Arbeit. 
 
-Es gibt also verschiedenste Möglichkeiten, um einem Weingut durch Digitalisierung bessere Prozessabläufe zu ermöglichen. Da es uns im Rahmen des Projektes nicht möglich sein wird, alle Ideen umzusetzen, haben wir uns entschieden, den Fokus hauptsächlich auf die Überwachung des Gärungsprozesses zu legen. Dabei werden wir (Teile) des intelligenten Lagersystems implementieren (Überprüfungen anzeigen und neue anlegen) und für das Tool rund um den Anbau Mockups entwerfen. 
+Es gibt also verschiedenste Möglichkeiten, um einem Weingut durch Digitalisierung bessere Prozessabläufe zu ermöglichen.
 
 Quelle: [Berufsbild](https://planet-beruf.de/fileadmin/assets/PDF/BKB/294.pdf) 
 
@@ -23,3 +23,26 @@ Quelle: [Berufsbild](https://planet-beruf.de/fileadmin/assets/PDF/BKB/294.pdf)
 7. Pressen der Früchte 
 8. Abfüllen, Lagerung  
 9. Chargen erstellen --> Verkauf
+
+### Abgrenzung von Idee, MockUps und Implementierung
+Da es uns im Rahmen des Projektes nicht möglich sein wird, alle oben erwähnten Ideen umzusetzen, erläutern wir hier den Umfang unseres Projektes.
+
+#### MockUps
+* Dashboard mit verschiedenen Handlungsempfehlungen und Erinnerungen
+* Beispielhafter Screen zum Anlegen von bestimmten Entitäten
+* Detaillierter Screen für das Anzeigen und Anlegen einer Überprüfung
+
+#### Datamodel
+* Darstellung aller benötigten Entitäten rund um den Gärungsprozess, mit Details während des Gärungsprozesses
+* Nur Andeutung weiterer Möglichkeiten, um das Datamodel zu erweitern oder andere Systeme zu integrieren
+
+#### Implementierung
+* Dashboard-Ausschnitt, der die nächsten fälligen Überprüfungen je Charge anzeigt
+* Auswahlmöglichkeit der angezeigten fälligen Überprüfungen
+* Anzeige der Überprüfung (Soll-Werte) und Möglichkeit der Eingabe aller Ist-Werte und eventuelle Anpassungen
+* Möglichkeit, die neue Überprüfung im System anzulegen
+
+#### Weitere Ideen
+* Integration von Wetter- und Bodendaten in Form von Wettervorhersagen und Sensoren auf den Agrarflächen, um die besten Zeitpunkte für Ernte, Bewässerung etc. zu empfehlen
+* Integriertes Warehouse System, um die fertig hergestellten Weine zu verwalten (beinhaltet Lagerung und Verkaufsabwicklung)
+* Schnittstelle mit Hotel und/oder Eiscafé, indem sie den fertig produzierten Wein zum einen kaufen oder auch noch nicht produzierten Wein vorbestellen bzw. vormerken können
