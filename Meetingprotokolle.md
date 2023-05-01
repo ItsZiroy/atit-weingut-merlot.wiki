@@ -68,3 +68,8 @@ Unsere Fragen:
 * Absprachen, welche Inspirationen wir aus dem Review umsetzen wollen
 * Aufgabenaufteilung von Diagrammen (Flussdiagramm für den Gärungsprozess und Use-Case-Diagram für die gesamte Idee)
 * Gemeinsamer Beginn des UIs des zu implementierenden Teils (Anstehende Überprüfungen für Chargen) und Implementierung der dafür benötigten Logik
+
+## 01.05.2023
+* Vorstellung des aktuellen Standes des MockUps
+* Vorstellung des nahezu fertigen ausimplementierten Teils
+* Absprachen, was wer wie noch machen soll
