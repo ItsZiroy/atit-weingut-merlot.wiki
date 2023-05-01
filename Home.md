@@ -1,3 +1,6 @@
+
+![weingutmerlot](https://user-images.githubusercontent.com/44354000/235459007-988d60be-3b3c-41c2-a7b9-52f211a6ca8c.png)
+
 Willkommen im Projekt-Wiki von atit-weingut-merlot.
 
 Dieses Wiki wird in einen technischen und einen geschäftlichen Teil unterteilt.
