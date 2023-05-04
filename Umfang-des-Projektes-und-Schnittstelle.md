@@ -7,7 +7,7 @@ Da es uns im Rahmen des Projektes nicht möglich sein wird, alle zuvor erwähnte
 * Detaillierter Screen für das Anzeigen und Anlegen einer Überprüfung
 
 #### Datamodel
-* Darstellung aller benötigten Entitäten rund um den Gärungsprozess, mit Details während des Gärungsprozesses
+* Darstellung aller benötigten Entitäten rund um den Gärungsprozess, mit vielen Details während des Gärungsprozesses
 * Nur Andeutung weiterer Möglichkeiten, um das Datamodel zu erweitern oder andere Systeme zu integrieren
 
 #### Implementierung
@@ -19,4 +19,9 @@ Da es uns im Rahmen des Projektes nicht möglich sein wird, alle zuvor erwähnte
 #### Weitere Ideen
 * Integration von Wetter- und Bodendaten in Form von Wettervorhersagen und Sensoren auf den Agrarflächen, um die besten Zeitpunkte für Ernte, Bewässerung etc. zu empfehlen
 * Integriertes Warehouse System, um die fertig hergestellten Weine zu verwalten (beinhaltet Lagerung und Verkaufsabwicklung)
-* Schnittstelle mit Hotel und/oder Eiscafé, indem sie den fertig produzierten Wein zum einen kaufen oder auch noch nicht produzierten Wein vorbestellen bzw. vormerken können
+
+### Überlegung Schnittstelle
+* Unser Wein kann digital verkauft und vorbestellt werden. 
+* Das Dashboard enthält auch eine Kachel für neu eingegangene (Vor-) Bestellungen.
+* (Vor-) Bestellen können alle Internetbenutzer, somit auch das Hotel und das Eiscafé.
+* Besonders wichtige Bestellungen von Kooperationspartnern wie dem Hotel und dem Eiscafé werden farblich hervorgehoben.
