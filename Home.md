@@ -10,7 +10,7 @@ Die Projektplanung und Übersicht findet hier statt: [GitHub Projects](https://g
 ### Geschäftsbezogene Themen
 * [Geschäftszweck](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Gesch%C3%A4ftszweck)
 * [Berufsbild Winzer und Digitalisierungsmöglichkeiten](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Berufsbild-Winzer-und-Digitalisierungsm%C3%B6glichkeiten)
-* [Umfang des Projektes](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Umfang-des-Projektes)
+* [Umfang des Projektes und Schnittstelle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Umfang-des-Projektes-und-Schnittstelle)
 * [Diagramme](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme)
 * [Betriebsanleitung](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Betriebsanleitung)
 * [Meetingprotokolle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meetingprotokolle)
