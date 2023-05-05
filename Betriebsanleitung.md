@@ -1,13 +1,13 @@
 ### Allgemeine Betriebsanleitung
-* Auf der Startseite des Dashboards werden von allen wichtigen Funktionen Kacheln angezeigt, die jeweils eine Vorschau der wichtigsten anstehenden Ereignisse beinhalten oder besonders wichtige Aktivitäten hervorheben.
-* Durch Auswahl einer Kachel gelangen Sie jeweils in die Detailansicht und können dort Verschiedenes anlegen oder sich anzeigen lassen.
-* Oben links können Sie die Sprache zwischen Deutsch, Englisch und Französisch auswählen.
+* Auf der Startseite des Dashboards werden die wichtigsten Infos angezeigt, die jeweils eine Vorschau der wichtigsten anstehenden Ereignisse beinhalten oder besonders wichtige Aktivitäten hervorheben.
+* Unten rechts können Sie die Sprache zwischen Deutsch, Englisch und Französisch auswählen.
+* Durch Auswahl einer Anzeige gelangen Sie jeweils in die Detailansicht.
+* Durch die Auswahl von "Zur Übersicht" gelangen Sie zu einer Anzeige von allen verfügbaren Kacheln. Von dort können die jeweiligen einzelnen Funktionalitäten aufgerufen. werden
 
 _Im Folgenden wird nicht jede Kachel im Detail erläutert, sondern nur die vollständig modellierten Teile_
-* Allgemein können Sie in jeder Detailansicht über den Home-Button oben links zurück zur Übersicht gelangen.
 
 ### Betriebsanleitung Überprüfung Gärungsprozess
-* Die Vorschau im Dashboard zeigt die nächsten 3 fälligen an.
+* Die Vorschau im Dashboard zeigt die nächsten fälligen Überprüfungen an.
 * Durch Auswahl dieser Kachel gelangen Sie zu einer Ansicht mit der jeweils nächsten Überprüfung für alle nicht fertige Chargen:
 
 ![image](https://user-images.githubusercontent.com/90916174/235296014-4b42bd7c-054c-4c2c-a05c-72b65c27f242.png)
