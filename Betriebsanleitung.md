@@ -1,12 +1,43 @@
-### Allgemeine Betriebsanleitung
-* Auf der Startseite des Dashboards werden die wichtigsten Infos angezeigt, die jeweils eine Vorschau der wichtigsten anstehenden Ereignisse beinhalten oder besonders wichtige Aktivitäten hervorheben.
+## Login
+Bitte geben Sie Ihren Benutzernamen und Ihr Passwort ein, um sich anzumelden.
+
+## Übersicht
+* Auf der Startseite des Dashboards werden die wichtigsten Informationen angezeigt, die jeweils eine Vorschau der wichtigsten anstehenden Ereignisse beinhalten oder besonders wichtige Aktivitäten hervorheben. Dies beinhalt anstehende Überprüfungen, eingegangene Bestellungen und dringende Neuigkeiten aus verschiedenen Arbeitsbereichen.
+* Durch Anklicken der Anzeige gelangen Sie jeweils zur Detailansicht.
 * Unten rechts können Sie die Sprache zwischen Deutsch, Englisch und Französisch auswählen.
-* Durch Auswahl einer Anzeige gelangen Sie jeweils in die Detailansicht.
-* Durch die Auswahl von "Zur Übersicht" gelangen Sie zu einer Anzeige von allen verfügbaren Kacheln. Von dort können die jeweiligen einzelnen Funktionalitäten aufgerufen. werden
+* Durch die Auswahl von "Zur Übersicht" gelangen Sie zu einer Anzeige von allen verfügbaren Kacheln. Von dort können die jeweiligen einzelnen Funktionalitäten aufgerufen werden.
 
-_Im Folgenden wird nicht jede Kachel im Detail erläutert, sondern nur die vollständig modellierten Teile_
+_Im Folgenden jede Kachel mit ihrer Idee erläutert. Manche Kacheln wurden detaillierter ausgearbeitet und werden daher ausführlicher erklärt als andere_
 
-### Betriebsanleitung Überprüfung Gärungsprozess
+## Erläuterung der einzelnen Kacheln
+### 1. Vorbereitung des Bodens
+* Hier können Sie eine geografische Übersicht über Ihre Anbauflächen sehen.
+* Neben der jeweiligen Weinkategorie können Sie auch die Relation der ungenutzten Fläche betrachten.
+
+### 2. Anpflanzen
+* Hier können Sie die Wettervorhersage einsehen und die auf dessen Basis empfohlenen Handlungen wie das Anpflanzen bestimmter neuer Reben.
+
+### 3. Pflege der Reben
+* Hier können Sie sich neben der Wettervorhersagen die Empfehlungen bezüglich Düngung, Bewässerung und Gefahren anschauen.
+
+### 4. Ernte
+* Hier wird übersichtlich dargestellt, wo sich welcher Ihrer Ernte-Roboter befindet.
+* Außerdem ist erkennbar, wie voll Ihr Roboter geladen ist, wie voll er momentan beladen ist.
+* Außerdem werden dringende Neuigkeiten separat angezeigt.
+
+### 5. Pressen der Früchte
+* Hier wird jeweils der Status der Maschinen angezeigt.
+
+### 6. Weinrezeptur
+* Hier können Sie sich bereits angelegte Weine im Detail anschauen und ein neues Rezept hinzufügen.
+
+#### Neuen Wein hinzufügen
+* Hier können Sie alle relevanten Attribute entweder aus einem DropDown-Menü auswählen oder frei eingeben.
+* Dazu gehören der Name des Weins, die Weinart, Inhaltsstoffe, Weinrebe(n), der Süßegrad, der Alkoholgehalt und der Gärungsprozess
+
+### 7. Gärungsprozess => Lager
+#### Überprüfung Gärungsprozess
+_Dies ist der ausimplementierte Teil_
 * Die Vorschau im Dashboard zeigt die nächsten fälligen Überprüfungen an.
 * Durch Auswahl dieser Kachel gelangen Sie zu einer Ansicht mit der jeweils nächsten Überprüfung für alle nicht fertige Chargen:
 
@@ -30,7 +61,7 @@ Folgendes können Sie beispielhaft in der Detailansicht sehen und anlegen:
 ![image](https://user-images.githubusercontent.com/90916174/235296109-8f394fd6-fc3d-4255-93a5-3aee97bcb4d5.png)
 
 ![image](https://user-images.githubusercontent.com/90916174/235296120-bef31297-9df8-4302-b0bd-19cc57599793.png)
-* Hinzugefügte Hefen können Sie in einer Liste sehen. Durch Anklicken einer bereits hinzugefügten Hefe, können Sie die Menge noch verändern oder durch Angabe der Menge 0 die Hefe wieder löschen.
+* Hinzugefügte Hefen können Sie in einer Liste sehen. Durch Anklicken einer bereits hinzugefügten Hefe, können Sie die Menge noch verändern oder durch Rechtsklick und Auswahl von "Delete" die Hefe wieder löschen.
 
 ![image](https://user-images.githubusercontent.com/90916174/235296131-afecfdf8-3d99-46c3-8c3f-8080f3e7850e.png)
 * Der Schalter, ob zum nächsten Gärungsprozessschritt übergegangen wird, ist standardmäßig auf "ja" eingestellt. Sollten Sie nicht in den nächsten Gärungsprozessschritt übergehen wollen, können Sie den Schalter auf "nein" umlegen. Dadurch erscheint ein Feld, in dem Sie das Datum für eine erneute Überprüfung des momentanen Gärungsprozessschrittes festlegen können. Außerdem haben Sie nun die Möglichkeit, die Charge als irreversibel zu kennzeichnen und somit den aktuellen Gärungsprozess zu beenden.
@@ -46,3 +77,7 @@ Folgendes können Sie beispielhaft in der Detailansicht sehen und anlegen:
 
 _Dieser Teil ist nicht mehr implementiert, gehört aber als Idee noch mit zur Funktionalität der Kachel_
 * Wenn Sie in der Überprüfung in den nächsten Gärungsprozessschritt übergegangen sind und keine Probleme beim Speichern aufgetreten sind, wird Ihnen angezeigt, welche Werte für den nächsten Gärungsprozessschritt gegebenenfalls geändert werden müssen. Zum Beispiel die Veränderung der Temperatur oder die Hinzugabe neuer Hefen.
+
+### 8. Abfüllen, Lagerung
+* Hier haben Sie eine Übersicht über den aktuellen Bestand und Status Ihres Lagers, Ihre eingegangenen Bestellungen und Ihr Vorbestellungen.
+* Außerdem können Sie den Status Ihrer Abfüllmaschinen einsehen.
