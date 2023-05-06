@@ -1,3 +1,5 @@
+_Anmerkung: Diese Betriebsanleitung bezieht sich auf unser gesamtes Projekt, von dem es in Figma ein MockUp gibt. Der Fokus liegt auf der Betriebsanleitung für den ausimplementierten Teil, welcher unter "7. Gärungsprozess => Lager" zu finden ist. Aber auch unsere anderen Überlegungen werden grob erläutert_
+
 ## Login
 Bitte geben Sie Ihren Benutzernamen und Ihr Passwort ein, um sich anzumelden.
 
