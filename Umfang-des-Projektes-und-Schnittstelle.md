@@ -19,9 +19,3 @@ Da es uns im Rahmen des Projektes nicht möglich sein wird, alle zuvor erwähnte
 #### Weitere Ideen
 * Integration von Wetter- und Bodendaten in Form von Wettervorhersagen und Sensoren auf den Agrarflächen, um die besten Zeitpunkte für Ernte, Bewässerung etc. zu empfehlen
 * Integriertes Warehouse System, um die fertig hergestellten Weine zu verwalten (beinhaltet Lagerung und Verkaufsabwicklung)
-
-### Überlegung Schnittstelle
-* Unser Wein kann digital verkauft und vorbestellt werden. 
-* Das Dashboard enthält auch eine Kachel für neu eingegangene (Vor-) Bestellungen.
-* (Vor-) Bestellen können alle Internetbenutzer, somit auch das Hotel und das Eiscafé.
-* Besonders wichtige Bestellungen von Kooperationspartnern wie dem Hotel und dem Eiscafé werden farblich hervorgehoben.
