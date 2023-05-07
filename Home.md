@@ -15,11 +15,12 @@ Die Projektplanung und Übersicht findet hier statt: [GitHub Projects](https://g
 * [Diagramme](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme)
   * [Use Case Diagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme#use-case-diagram)
   * [Flussdiagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme#flussdiagramm)
-* [Betriebsanleitung](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Betriebsanleitung)
+* [Prototyp Figma](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Prototyp-Figma)
 * [Meetingprotokolle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meetingprotokolle)
 * [Offene Fragen](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Offene-Fragen)
+
 ### Themen zur Implementierung
-* [Prototyp](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Prototyp)
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
+* [Betriebsanleitung](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Betriebsanleitung)
 * [Continuous Integration](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Continuous-Integration)
 * [initialize.sql Script generieren](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Generating-SQL-Create-script)
