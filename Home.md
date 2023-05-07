@@ -19,3 +19,4 @@ Die Projektplanung und Übersicht findet hier statt: [GitHub Projects](https://g
 ### Themen zur Implementierung
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
 * [Continuous Integration](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Continuous-Integration)
+* [initialize.sql Script generieren](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Generating-SQL-Create-script)
