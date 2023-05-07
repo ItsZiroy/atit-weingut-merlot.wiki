@@ -8,4 +8,5 @@
 * Wichtige Kooperationspartner wie beispielsweise Dr. Carla von Bettwitz, Inhaberin des Hotel, oder Familie Gelatelli, den Besitzern des Eiscafés, werden in unserem Onlineshop oder auch bei persönlichen Verkäufen Rabatte angeboten.
 * Die Bestellungen unserer Kooperationspartnern werden in unserem System farblich hervorgehoben, damit diese vorrangig behandelt werden können.
 
+### Beispieldarstellung des Interfaces des Shops
 ![image](https://user-images.githubusercontent.com/128143531/236685744-00175866-1d56-4baf-87ab-d109101370fd.png)
