@@ -9,4 +9,4 @@
 * Die Bestellungen unserer Kooperationspartnern werden in unserem System farblich hervorgehoben, damit diese vorrangig behandelt werden können.
 
 ### Beispieldarstellung des Interfaces des Shops
-![image](https://user-images.githubusercontent.com/128143531/236685744-00175866-1d56-4baf-87ab-d109101370fd.png)
+![UML Diagramm](https://user-images.githubusercontent.com/44354000/236690598-4440f17d-3f32-4f16-ad2c-26b0da9abc01.png)
