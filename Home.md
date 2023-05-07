@@ -17,7 +17,6 @@ Die Projektplanung und Übersicht findet hier statt: [GitHub Projects](https://g
   * [Flussdiagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme#flussdiagramm)
 * [Prototyp Figma](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Prototyp-Figma)
 * [Meetingprotokolle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meetingprotokolle)
-* [Offene Fragen](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Offene-Fragen)
 
 ### Themen zur Implementierung
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
