@@ -1,8 +1,8 @@
 
 ![weingutmerlot_square](https://user-images.githubusercontent.com/44354000/236677688-7728d559-6ceb-45fc-9102-e95c76362b39.png)
 
-### [Home](https://github.com/ItsZiroy/atit-weingut-merlot/wiki)
-### [Handover](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/handover-document)
+### [Home 🏠](https://github.com/ItsZiroy/atit-weingut-merlot/wiki)
+### [Handover Document 👋](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/handover-document)
 ### Geschäftsbezogene Themen
 * [Geschäftszweck](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Gesch%C3%A4ftszweck)
 * [Berufsbild Winzer und Digitalisierungsmöglichkeiten](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Berufsbild-Winzer-und-Digitalisierungsm%C3%B6glichkeiten)
