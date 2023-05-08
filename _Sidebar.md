@@ -16,6 +16,7 @@
 * [Offene Fragen](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Offene-Fragen)
 ### Themen zur Implementierung
 * [Prototyp](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Prototyp-Figma)
+* [Klassendiagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Klassendiagramm)
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
 * [Continuous Integration](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Continuous-Integration)
 * [initialize.sql Script generieren](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Generating-SQL-Create-script)
