@@ -1,3 +1,4 @@
+### Ursprüngliches Anforderungsdokument
 1.  Möglichkeit zum Hinzufügen eines neuen Weines
 
     1.  Name vergeben
@@ -89,3 +90,7 @@
     6.  Übergang zu nächstem Prozessschritt ja, nein?
 
         1.  Wenn letzter Prozessschritt dann: Charge fertig ja, nein?
+
+
+### Zeitlicher Verlauf
+* Mit der Zeit sind uns nach und nach noch verschiedene Punkte aufgefallen, die geändert werden sollten. Die groben Anforderungen sind gleich geblieben, im Detail kam es mit der Zeit aber zu leichten Abweichungen, welche in den jeweiligen Diagrammen und Anleitungen hervorgehen.
