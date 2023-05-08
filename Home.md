@@ -5,7 +5,7 @@ Willkommen im Projekt-Wiki von atit-weingut-merlot.
 
 Dieses Wiki wird in einen technischen und einen geschäftlichen Teil unterteilt.
 
-Die Projektplanung und Übersicht findet hier statt: [GitHub Projects](https://github.com/users/ItsZiroy/projects/2)
+Bevor Sie starten empfehlen wir einen Blick ins [Handover Dokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/handover-document) zu werfen, um eine Übersicht über das Projekt zu bekommen!
 
 ### Geschäftsbezogene Themen
 * [Geschäftszweck](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Gesch%C3%A4ftszweck)
