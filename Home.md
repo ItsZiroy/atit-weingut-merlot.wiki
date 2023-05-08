@@ -20,6 +20,7 @@ Bevor Sie starten empfehlen wir einen Blick ins [Handover Dokument](https://gith
 
 ### Themen zur Implementierung
 * [Anforderungsdokument](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Anforderungsdokument)
+* [Klassendiagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Klassendiagramm)
 * [Betriebsanleitung](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Betriebsanleitung)
 * [Continuous Integration](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Continuous-Integration)
 * [initialize.sql Script generieren](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Generating-SQL-Create-script)
