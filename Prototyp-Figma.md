@@ -18,8 +18,9 @@ _Anmerkung: Diese Anleitung erklärt die Hintergedanken und Funktionalitäten un
 * Durch Anklicken der Anzeige gelangen Sie jeweils zur Detailansicht.
 * Links sehen Sie ein Menü mit allen Funktionen.
 * Unten rechts können Sie die Sprache wechseln.
+* Es ist angedacht, sich diese Startseite über den Einstellungs-Button manuell zusammenstellen zu können (nicht implementiert).
 
-_Im Folgenden jeder Unterpunkt der Menüleiste mit ihrer Idee erläutert. Manche Kacheln wurden detaillierter ausgearbeitet und werden daher ausführlicher erklärt als andere_
+_Im Folgenden wird jeder Unterpunkt der Menüleiste mit seiner Idee erläutert. Manche Kacheln wurden detaillierter ausgearbeitet und werden daher ausführlicher erklärt als andere_
 
 ## Erläuterung der einzelnen Menüpunkte
 ### 1. Vorbereitung des Bodens
