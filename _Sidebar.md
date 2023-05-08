@@ -3,6 +3,7 @@
 
 ### [Home 🏠](https://github.com/ItsZiroy/atit-weingut-merlot/wiki)
 ### [Handover Document 👋](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/handover-document)
+### [Präsentation 🎤](https://github.com/ItsZiroy/atit-weingut-merlot/files/11422533/Weingut.Merlot.pptx)
 ### Geschäftsbezogene Themen
 * [Geschäftszweck](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Gesch%C3%A4ftszweck)
 * [Berufsbild Winzer und Digitalisierungsmöglichkeiten](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Berufsbild-Winzer-und-Digitalisierungsm%C3%B6glichkeiten)
