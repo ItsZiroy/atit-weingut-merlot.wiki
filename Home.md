@@ -16,6 +16,7 @@ Bevor Sie starten empfehlen wir einen Blick ins [Handover Dokument](https://gith
   * [Use Case Diagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme#use-case-diagram)
   * [Flussdiagramm](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Diagramme#flussdiagramm)
 * [Prototyp Figma](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Prototyp-Figma)
+* [Abschluss-Präsentation](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Abschlusspr%C3%A4sentation)
 * [Meetingprotokolle](https://github.com/ItsZiroy/atit-weingut-merlot/wiki/Meetingprotokolle)
 
 ### Themen zur Implementierung
